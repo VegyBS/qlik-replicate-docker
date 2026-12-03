@@ -1,0 +1,240 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "01a23935-c7e1-7afb-b706-1f37a4bfceac",
+  "CreatedAt": "2026-12-03T00:02:35.617721603Z",
+  "ArtifactName": "out/install-2026.5.2",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "replicate/addons/samples/MyPasswordProvider/MyPasswordProvider.c",
+      "Class": "secret",
+      "Secrets": [
+        {
+          "RuleID": "aws-access-key-id",
+          "Category": "AWS",
+          "Severity": "CRITICAL",
+          "Title": "AWS Access Key ID",
+          "StartLine": 111,
+          "EndLine": 111,
+          "Code": {
+            "Lines": [
+              {
+                "Number": 109,
+                "Content": "\telse if (STREQ(name, \"s3SecretKey\"))",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\telse if (STREQ(name, \"s3SecretKey\"))",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 110,
+                "Content": "\t{",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t{",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 111,
+                "Content": "\t\t// Override the principal defined in the endpoint settings to ********************,",
+                "IsCause": true,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t// Override the principal defined in the endpoint settings to ********************,",
+                "FirstCause": true,
+                "LastCause": true
+              },
+              {
+                "Number": 112,
+                "Content": "\t\t// and set the password.",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t// and set the password.",
+                "FirstCause": false,
+                "LastCause": false
+              }
+            ]
+          },
+          "Match": "\t\t// Override the principal defined in the endpoint settings to ********************,",
+          "Offset": 5110
+        },
+        {
+          "RuleID": "aws-access-key-id",
+          "Category": "AWS",
+          "Severity": "CRITICAL",
+          "Title": "AWS Access Key ID",
+          "StartLine": 113,
+          "EndLine": 113,
+          "Code": {
+            "Lines": [
+              {
+                "Number": 111,
+                "Content": "\t\t// Override the principal defined in the endpoint settings to ********************,",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t// Override the principal defined in the endpoint settings to ********************,",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 112,
+                "Content": "\t\t// and set the password.",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t// and set the password.",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 113,
+                "Content": "\t\tstring_copy(principal, \"********************\", principal_len);",
+                "IsCause": true,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\tstring_copy(principal, \"********************\", principal_len);",
+                "FirstCause": true,
+                "LastCause": true
+              },
+              {
+                "Number": 114,
+                "Content": "\t\tstring_copy(secret, \"v014GZaAAvAeLJwsmZZmkBj7iUKkT/s+ZhmWW5L\", secret_len);",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\tstring_copy(secret, \"v014GZaAAvAeLJwsmZZmkBj7iUKkT/s+ZhmWW5L\", secret_len);",
+                "FirstCause": false,
+                "LastCause": false
+              }
+            ]
+          },
+          "Match": "\t\tstring_copy(principal, \"********************\", principal_len);",
+          "Offset": 5187
+        }
+      ]
+    },
+    {
+      "Target": "replicate/webroot/scripts/endpoints_gen/endpoints_reg.js",
+      "Class": "secret",
+      "Secrets": [
+        {
+          "RuleID": "aws-access-key-id",
+          "Category": "AWS",
+          "Severity": "CRITICAL",
+          "Title": "AWS Access Key ID",
+          "StartLine": 53970,
+          "EndLine": 53970,
+          "Code": {
+            "Lines": [
+              {
+                "Number": 53968,
+                "Content": "\t\t\tvisible_exp: \"model.accessType == 'KEY_PAIR'\",",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tvisible_exp: \"model.accessType == 'KEY_PAIR'\",",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 53969,
+                "Content": "\t\t\tdisplay_order: 95,",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tdisplay_order: 95,",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 53970,
+                "Content": "\t\t\tplaceholder: \"e.g. ********************\",",
+                "IsCause": true,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tplaceholder: \"e.g. ********************\",",
+                "FirstCause": true,
+                "LastCause": true
+              },
+              {
+                "Number": 53971,
+                "Content": "\t\t\tversion: \"6.6\"",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tversion: \"6.6\"",
+                "FirstCause": false,
+                "LastCause": false
+              }
+            ]
+          },
+          "Match": "\t\t\tplaceholder: \"e.g. ********************\",",
+          "Offset": 1157756
+        },
+        {
+          "RuleID": "aws-access-key-id",
+          "Category": "AWS",
+          "Severity": "CRITICAL",
+          "Title": "AWS Access Key ID",
+          "StartLine": 64218,
+          "EndLine": 64218,
+          "Code": {
+            "Lines": [
+              {
+                "Number": 64216,
+                "Content": "\t\t\tvisible_exp: \"model.storageType == 'AMAZON_S3' \u0026\u0026 model.s3AccessType == 'KEY_PAIR'\",",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tvisible_exp: \"model.storageType == 'AMAZON_S3' \u0026\u0026 model.s3AccessType == 'KEY_PAIR'\",",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 64217,
+                "Content": "\t\t\tdisplay_order: 95,",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tdisplay_order: 95,",
+                "FirstCause": false,
+                "LastCause": false
+              },
+              {
+                "Number": 64218,
+                "Content": "\t\t\tplaceholder: \"e.g. ********************\",",
+                "IsCause": true,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tplaceholder: \"e.g. ********************\",",
+                "FirstCause": true,
+                "LastCause": true
+              },
+              {
+                "Number": 64219,
+                "Content": "\t\t\tversion: \"2022.11\"",
+                "IsCause": false,
+                "Annotation": "",
+                "Truncated": false,
+                "Highlighted": "\t\t\tversion: \"2022.11\"",
+                "FirstCause": false,
+                "LastCause": false
+              }
+            ]
+          },
+          "Match": "\t\t\tplaceholder: \"e.g. ********************\",",
+          "Offset": 1374171
+        }
+      ]
+    }
+  ]
+}
