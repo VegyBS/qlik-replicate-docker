@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a260d3-9d0e-7ba2-8f7e-d4975ce71d5e",
-  "CreatedAt": "2026-12-10T16:40:10.766763935Z",
+  "ReportID": "01a2663b-d55f-71f1-bb32-dfac9b7e260d",
+  "CreatedAt": "2026-12-11T17:52:07.007129247Z",
   "ArtifactID": "sha256:0075c04001c0d2403c29eaf48284a0445646be96352ba15fec50fdcb7460dc86",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
@@ -16551,6 +16551,1091 @@
       ],
       "Vulnerabilities": [
         {
+          "VulnerabilityID": "CVE-2026-102633",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-102633",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:15dc3c8cc497f14e1e44cfc6f31f275c899b3a7a42c4d2062fafd24cad8350ae",
+          "Title": "expat: expat: Denial of Service via integer overflow in expat_realloc",
+          "Description": "libexpat versions 2.7.2 through 2.8.5 contain an integer overflow vulnerability in expat_realloc() function on 32-bit platforms when computing allocation sizes. Attackers supplying malicious XML to applications parsing with vulnerable libexpat can cause heap buffer overflow, memory corruption, or denial of service.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "photon": 2,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:92323",
+            "https://access.redhat.com/errata/RHSA-2026:98478",
+            "https://access.redhat.com/security/cve/CVE-2026-102633",
+            "https://bugzilla.redhat.com/2543288",
+            "https://bugzilla.redhat.com/2547476",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2517901",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2538967",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2543288",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2547476",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102633",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66046",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-77214",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93990",
+            "https://errata.almalinux.org/8/ALSA-2026-92323.html",
+            "https://errata.rockylinux.org/RLSA-2026:98478",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/R_2_8_5/expat/lib/xmlparse.c#L1003",
+            "https://github.com/libexpat/libexpat/commit/209801d7fbaf07ab74bae8cb32dd2ab9e5846118",
+            "https://github.com/libexpat/libexpat/pull/1392",
+            "https://linux.oracle.com/cve/CVE-2026-102633.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98582.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-102633",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-102633",
+            "https://www.vulncheck.com/advisories/libexpat-2.7.2-through-2.8.5-integer-overflow-in-expat-realloc"
+          ],
+          "PublishedDate": "2026-09-29T17:17:06.98Z",
+          "LastModifiedDate": "2026-11-10T13:18:18.873Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-113351",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-113351",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:89bf2cd98d942068118ef74b680081c79518798144a4610ec8fa08d68e62229f",
+          "Title": "expat: expat: Denial of Service via improper memory tracking in XML_ParserReset",
+          "Description": "libexpat 2.7.2 through 2.9.0 contains a denial of service vulnerability because XML_ParserReset zeroes the direct byte count but never offsets tracked heap allocations. Attackers can submit a large XML document so later documents on the same reset parser fail with XML_ERROR_NO_MEMORY until it is recreated.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-909"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 3,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100671",
+            "https://access.redhat.com/errata/RHSA-2026:100679",
+            "https://access.redhat.com/security/cve/CVE-2026-113351",
+            "https://advisory.echohq.com/cve/cve-2026-113351",
+            "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1151840",
+            "https://bugzilla.redhat.com/2556110",
+            "https://bugzilla.redhat.com/2562538",
+            "https://bugzilla.redhat.com/2562544",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2556110",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559312",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562538",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562544",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-113351",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370",
+            "https://docs.bell-sw.com/security/cves/cve-2026-113351",
+            "https://errata.almalinux.org/8/ALSA-2026-100671.html",
+            "https://errata.rockylinux.org/RLSA-2026:100679",
+            "https://github.com/cveproject/cvelistv5/tree/main/cves/2026/113xxx/cve-2026-113351.json",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L1560",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L860-L884",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#l1560",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#l860-l884",
+            "https://github.com/libexpat/libexpat/pull/1431",
+            "https://linux.oracle.com/cve/CVE-2026-113351.html",
+            "https://linux.oracle.com/errata/ELSA-2026-100681.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-113351",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-113351",
+            "https://security-tracker.debian.org/tracker/cve-2026-113351",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-113351",
+            "https://www.vulncheck.com/advisories/libexpat-2.7.2-through-2.9.0-denial-of-service-via-xml-parserreset"
+          ],
+          "PublishedDate": "2026-10-20T11:17:19.363Z",
+          "LastModifiedDate": "2026-11-03T21:26:47.25Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115506",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115506",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:57b1c74ce04102133826d211cde6bc461d21d8c97ca9e797639eb76b4c125f9b",
+          "Title": "expat: expat: Denial of Service via delayed entity amplification detection",
+          "Description": "libexpat through 2.9.0 contains a denial of service vulnerability because billion laughs protection in accountingDiffTolerated() in xmlparse.c detects entity amplification too late. Attackers can supply a moderately sized XML document with a large DTD and nested entity expansions to consume tens of seconds of CPU per parse.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-776"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 3,
+            "julia": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100679",
+            "https://access.redhat.com/errata/RHSA-2026:106201",
+            "https://access.redhat.com/security/cve/CVE-2026-115506",
+            "https://bugzilla.redhat.com/2559312",
+            "https://bugzilla.redhat.com/2562538",
+            "https://bugzilla.redhat.com/2562544",
+            "https://bugzilla.redhat.com/2583276",
+            "https://bugzilla.redhat.com/2583278",
+            "https://bugzilla.redhat.com/2583280",
+            "https://bugzilla.redhat.com/2583283",
+            "https://bugzilla.redhat.com/2583290",
+            "https://bugzilla.redhat.com/2583293",
+            "https://bugzilla.redhat.com/2583302",
+            "https://bugzilla.redhat.com/2583307",
+            "https://bugzilla.redhat.com/2583314",
+            "https://bugzilla.redhat.com/2583323",
+            "https://bugzilla.redhat.com/2583327",
+            "https://bugzilla.redhat.com/2583331",
+            "https://bugzilla.redhat.com/2583332",
+            "https://bugzilla.redhat.com/2583339",
+            "https://bugzilla.redhat.com/2583340",
+            "https://bugzilla.redhat.com/2583348",
+            "https://bugzilla.redhat.com/2583349",
+            "https://bugzilla.redhat.com/2583351",
+            "https://bugzilla.redhat.com/2583361",
+            "https://bugzilla.redhat.com/2583363",
+            "https://bugzilla.redhat.com/2583365",
+            "https://bugzilla.redhat.com/2583368",
+            "https://bugzilla.redhat.com/2583460",
+            "https://bugzilla.redhat.com/2583462",
+            "https://bugzilla.redhat.com/2583463",
+            "https://bugzilla.redhat.com/2583464",
+            "https://bugzilla.redhat.com/2583465",
+            "https://bugzilla.redhat.com/2583466",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2556110",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559312",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562538",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562544",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-113351",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370",
+            "https://errata.almalinux.org/8/ALSA-2026-106201.html",
+            "https://errata.rockylinux.org/RLSA-2026:100679",
+            "https://github.com/hannob/lololol",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/issues/1160",
+            "https://github.com/libexpat/libexpat/pull/1433",
+            "https://linux.oracle.com/cve/CVE-2026-115506.html",
+            "https://linux.oracle.com/errata/ELSA-2026-106862.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115506",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115506",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.9.0-denial-of-service-via-billion-laughs-detection-delay"
+          ],
+          "PublishedDate": "2026-10-22T20:17:06.62Z",
+          "LastModifiedDate": "2026-11-02T18:27:06.127Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-117610",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-117610",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:afcdb96cc4375d95aaae821ec5bcead19eb62676424eb22df063778e42426f80",
+          "Title": "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing",
+          "Description": "libexpat through 2.9.0 contains a NULL pointer dereference vulnerability in externalEntityInitProcessor2() in lib/xmlparse.c that mishandles the XML_TOK_NONE token from empty input. Attackers who control stream chunking can force an empty non-final first parse on an external entity subparser, causing a later parse to crash the application.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100679",
+            "https://access.redhat.com/errata/RHSA-2026:106201",
+            "https://access.redhat.com/security/cve/CVE-2026-117610",
+            "https://bugzilla.redhat.com/2559312",
+            "https://bugzilla.redhat.com/2562538",
+            "https://bugzilla.redhat.com/2562544",
+            "https://bugzilla.redhat.com/2583276",
+            "https://bugzilla.redhat.com/2583278",
+            "https://bugzilla.redhat.com/2583280",
+            "https://bugzilla.redhat.com/2583283",
+            "https://bugzilla.redhat.com/2583290",
+            "https://bugzilla.redhat.com/2583293",
+            "https://bugzilla.redhat.com/2583302",
+            "https://bugzilla.redhat.com/2583307",
+            "https://bugzilla.redhat.com/2583314",
+            "https://bugzilla.redhat.com/2583323",
+            "https://bugzilla.redhat.com/2583327",
+            "https://bugzilla.redhat.com/2583331",
+            "https://bugzilla.redhat.com/2583332",
+            "https://bugzilla.redhat.com/2583339",
+            "https://bugzilla.redhat.com/2583340",
+            "https://bugzilla.redhat.com/2583348",
+            "https://bugzilla.redhat.com/2583349",
+            "https://bugzilla.redhat.com/2583351",
+            "https://bugzilla.redhat.com/2583361",
+            "https://bugzilla.redhat.com/2583363",
+            "https://bugzilla.redhat.com/2583365",
+            "https://bugzilla.redhat.com/2583368",
+            "https://bugzilla.redhat.com/2583460",
+            "https://bugzilla.redhat.com/2583462",
+            "https://bugzilla.redhat.com/2583463",
+            "https://bugzilla.redhat.com/2583464",
+            "https://bugzilla.redhat.com/2583465",
+            "https://bugzilla.redhat.com/2583466",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2556110",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559312",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562538",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562544",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-113351",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370",
+            "https://errata.almalinux.org/8/ALSA-2026-106201.html",
+            "https://errata.rockylinux.org/RLSA-2026:100679",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L3468-L3510",
+            "https://github.com/libexpat/libexpat/commit/7b0d50e4b1d16fafd55876260701e04279a7489d",
+            "https://github.com/libexpat/libexpat/commit/bfc28346fa3efeb8ca56c17437d24a7344e5feab",
+            "https://github.com/libexpat/libexpat/commit/cedb704d2cad9d6ef77f8f172104d3e751eccfd2",
+            "https://github.com/libexpat/libexpat/pull/1444",
+            "https://linux.oracle.com/cve/CVE-2026-117610.html",
+            "https://linux.oracle.com/errata/ELSA-2026-106862.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-117610",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-117610",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.9.0-null-pointer-dereference-via-external-entity-subparser"
+          ],
+          "PublishedDate": "2026-10-28T03:17:12.777Z",
+          "LastModifiedDate": "2026-11-05T16:17:35.787Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-118370",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-118370",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:ca6a07a9f7796c3393368d4ecce8bae2a965c801c1111decbecd452c768e0ef6",
+          "Title": "expat: expat: Denial of Service via integer overflow during XML attribute parsing",
+          "Description": "libexpat through 2.9.0 contains a signed integer overflow vulnerability in storeAtts() in lib/xmlparse.c that allows attackers to trigger out-of-bounds writes via oversized attribute counts. Attackers can supply a multi-gigabyte document with a start tag carrying over 2^30 attributes to overflow attIndex and nPrefixes, crashing applications or corrupting heap memory.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 8.2,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V3Score": 8.2
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100679",
+            "https://access.redhat.com/errata/RHSA-2026:106201",
+            "https://access.redhat.com/security/cve/CVE-2026-118370",
+            "https://bugzilla.redhat.com/2559312",
+            "https://bugzilla.redhat.com/2562538",
+            "https://bugzilla.redhat.com/2562544",
+            "https://bugzilla.redhat.com/2583276",
+            "https://bugzilla.redhat.com/2583278",
+            "https://bugzilla.redhat.com/2583280",
+            "https://bugzilla.redhat.com/2583283",
+            "https://bugzilla.redhat.com/2583290",
+            "https://bugzilla.redhat.com/2583293",
+            "https://bugzilla.redhat.com/2583302",
+            "https://bugzilla.redhat.com/2583307",
+            "https://bugzilla.redhat.com/2583314",
+            "https://bugzilla.redhat.com/2583323",
+            "https://bugzilla.redhat.com/2583327",
+            "https://bugzilla.redhat.com/2583331",
+            "https://bugzilla.redhat.com/2583332",
+            "https://bugzilla.redhat.com/2583339",
+            "https://bugzilla.redhat.com/2583340",
+            "https://bugzilla.redhat.com/2583348",
+            "https://bugzilla.redhat.com/2583349",
+            "https://bugzilla.redhat.com/2583351",
+            "https://bugzilla.redhat.com/2583361",
+            "https://bugzilla.redhat.com/2583363",
+            "https://bugzilla.redhat.com/2583365",
+            "https://bugzilla.redhat.com/2583368",
+            "https://bugzilla.redhat.com/2583460",
+            "https://bugzilla.redhat.com/2583462",
+            "https://bugzilla.redhat.com/2583463",
+            "https://bugzilla.redhat.com/2583464",
+            "https://bugzilla.redhat.com/2583465",
+            "https://bugzilla.redhat.com/2583466",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2556110",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2559312",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562538",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562544",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-113351",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370",
+            "https://errata.almalinux.org/8/ALSA-2026-106201.html",
+            "https://errata.rockylinux.org/RLSA-2026:100679",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L4138-L4140",
+            "https://github.com/libexpat/libexpat/commit/1bac53c4fc460a03cd9860f39501c7979f6750ae",
+            "https://github.com/libexpat/libexpat/commit/621cb2c78b253ee023a86bc91d6ddb048481c04c",
+            "https://github.com/libexpat/libexpat/pull/1450",
+            "https://linux.oracle.com/cve/CVE-2026-118370.html",
+            "https://linux.oracle.com/errata/ELSA-2026-106862.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-118370",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-118370",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.9.0-integer-overflow-in-storeatts-via-attindex-and-nprefixes"
+          ],
+          "PublishedDate": "2026-10-28T03:17:13.293Z",
+          "LastModifiedDate": "2026-11-02T20:17:37.377Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-124317",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-124317",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:210634aba479e575f7460e23f5d5702d7b6801acfedd5f395e2813aeebf97f60",
+          "Title": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability i ...",
+          "Description": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability in unknown_toUtf8() and unknown_toUtf16() in xmltok.c when handling application-registered unknown encodings. Attackers can supply a document ending in a truncated multibyte sequence so the convert callback reads past the parse buffer, leaking adjacent memory or crashing applications.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-126"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "azure": 2,
+            "ubuntu": 2
+          },
+          "References": [
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/a70841d9ffa64ddde29ab824ed6305035ebe4c47/expat/lib/xmltok.c#L1274-L1322",
+            "https://github.com/libexpat/libexpat/pull/1492",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-124317",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-124317",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.10.0-out-of-bounds-read-via-unknown-toutf8-and-unknown-toutf16"
+          ],
+          "PublishedDate": "2026-11-07T15:17:16.08Z",
+          "LastModifiedDate": "2026-11-11T05:19:36.56Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-128241",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-128241",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:98f6299b48460735e8abce25dd5e0c54ffefbca1c1886bf4d773a8181ddbb609",
+          "Title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory",
+          "Description": "The xmlwf tool in libexpat through 2.10.0 contains a symlink following vulnerability because -d output mode opens files with fopen(\"wb\"), which follows symbolic links. Local attackers with write access to the output directory can plant a symlink at the expected output name to truncate or overwrite files writable by the xmlwf user.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-59"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "azure": 2,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N",
+              "V3Score": 4.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-128241",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275",
+            "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347",
+            "https://github.com/libexpat/libexpat/pull/1502",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-128241",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-128241",
+            "https://www.vulncheck.com/advisories/libexpat-xmlwf-through-2.10.0-symlink-following-via-d-output-directory"
+          ],
+          "PublishedDate": "2026-11-13T10:18:12.01Z",
+          "LastModifiedDate": "2026-11-17T14:17:38.427Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-137992",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-137992",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:ce14d5e1979592ac1fb5704c08710335e787a61cdf40c66ee54280bf81387f37",
+          "Title": "expat: expat: Denial of Service via duplicate XML attribute declarations",
+          "Description": "libexpat through 2.11.0 contains a denial of service vulnerability in defineAttribute() of lib/xmlparse.c that fails to detect duplicate non-ID #IMPLIED or #REQUIRED attribute declarations. Attackers can supply a crafted XML document with repeated ATTLIST declarations in an internal DTD subset to cause quadratic CPU consumption in storeAtts() during parsing.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "azure": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-137992",
+            "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L8218-L8280",
+            "https://github.com/libexpat/libexpat/pull/1537",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-137992",
+            "https://ubuntu.com/security/notices/USN-9276-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-137992",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-defineattribute-duplicate-declarations"
+          ],
+          "PublishedDate": "2026-11-27T17:17:58.203Z",
+          "LastModifiedDate": "2026-11-30T17:18:48.45Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-139881",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-139881",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:c0aa009517a2f46ca9a225cdd42707a07b8919dd1b3d35b8aeba692caf159646",
+          "Title": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnera ...",
+          "Description": "libexpat 2.2.3 through 2.11.0 contains an insufficient entropy vulnerability in writeRandomBytes_dev_urandom() that falls back to a predictable hash salt after short reads. Attackers can craft XML documents with names colliding in the parser's hash tables, causing hash flooding and excessive CPU consumption.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-331"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ubuntu": 2
+          },
+          "References": [
+            "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/random_dev_urandom.c#L47-L74",
+            "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L1166-L1190",
+            "https://github.com/libexpat/libexpat/pull/1542",
+            "https://ubuntu.com/security/notices/USN-9720-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-139881",
+            "https://www.vulncheck.com/advisories/libexpat-2.2.3-through-2.11.0-insufficient-entropy-via-dev-urandom-short-read"
+          ],
+          "PublishedDate": "2026-11-30T17:18:52.71Z",
+          "LastModifiedDate": "2026-12-01T22:17:58.233Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-141595",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-141595",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:66016312cb818fe7597d7982940ebc6047f8724a776ecbd63e980ddf9945b79e",
+          "Title": "libexpat through 2.11.0 contains a denial of service vulnerability in  ...",
+          "Description": "libexpat through 2.11.0 contains a denial of service vulnerability in storeAtts() in lib/xmlparse.c that scans valueless default attribute declarations for every start tag. Attackers can supply XML with an internal DTD declaring many #IMPLIED attributes for one element followed by many start tags, causing quadratic CPU consumption.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ubuntu": 2
+          },
+          "References": [
+            "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4510-L4513",
+            "https://github.com/libexpat/libexpat/pull/1535",
+            "https://ubuntu.com/security/notices/USN-9720-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-141595",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-storeatts-default-attributes"
+          ],
+          "PublishedDate": "2026-12-02T02:17:42.647Z",
+          "LastModifiedDate": "2026-12-02T14:17:15.02Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-76641",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-76641",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:48fced7837fa9b33ba748654a1a87cd99a4a32b1e3af2babbbc97a9093f4fd46",
+          "Title": "expat: Expat: Denial of Service via XML external entity parsing",
+          "Description": "Expat through 2.8.3 contains an out-of-bounds read vulnerability that allows attackers to trigger memory corruption by processing XML with external entity parsers created via XML_ExternalEntityParserCreate. A struct size mismatch between ELEMENT_TYPE members causes storeAtts to read the attIndex member past allocated memory boundaries, resulting in failure to normalize whitespace in non-CDATA attributes or a wild pointer dereference causing a segfault. This vulnerability was introduced by the fix for CVE-2026-66046.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102193",
+            "https://access.redhat.com/security/cve/CVE-2026-76641",
+            "https://bugzilla.redhat.com/2468575",
+            "https://bugzilla.redhat.com/2517901",
+            "https://bugzilla.redhat.com/2538967",
+            "https://bugzilla.redhat.com/2547476",
+            "https://bugzilla.redhat.com/2562538",
+            "https://bugzilla.redhat.com/2562544",
+            "https://errata.almalinux.org/8/ALSA-2026-102193.html",
+            "https://github.com/libexpat/libexpat/commit/98599f6dcc2b460410881fe420f5f55d6bec63bf",
+            "https://github.com/libexpat/libexpat/pull/1331",
+            "https://linux.oracle.com/cve/CVE-2026-76641.html",
+            "https://linux.oracle.com/errata/ELSA-2026-102193.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-76641",
+            "https://ubuntu.com/security/notices/USN-8813-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-76641",
+            "https://www.vulncheck.com/advisories/expat-out-of-bounds-read-via-dtdcopy"
+          ],
+          "PublishedDate": "2026-08-20T18:16:51.887Z",
+          "LastModifiedDate": "2026-10-26T10:10:00.14Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-76956",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-76956",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:65987a4c14d870979685fd621128e3ceea8d1b7a109c6f94403cb9b081be17b8",
+          "Title": "libexpat: libexpat: Denial of Service via hash flooding attack with crafted XML",
+          "Description": "In libexpat 2.8.2 and 2.8.3 before 2.8.4, misinterpretation of getentropy's return code leads to insufficient entropy, which results in being vulnerable to hash flooding attacks, causing a denial of service via crafted XML content.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-394"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-76956",
+            "https://github.com/libexpat/libexpat/pull/1326",
+            "https://github.com/libexpat/libexpat/pull/1329",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-76956",
+            "https://www.cve.org/CVERecord?id=CVE-2026-76956"
+          ],
+          "PublishedDate": "2026-08-20T05:16:29.61Z",
+          "LastModifiedDate": "2026-09-08T21:08:20.697Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-77214",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-77214",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:15f5053ac3891af9ccd7e2e73252f1d00f29609d84446d984ddac9e660ca55e7",
+          "Title": "expat: expat: Information disclosure via heap buffer over-read in XML_ParseBuffer",
+          "Description": "libexpat before commit 13c5f63 contains a heap buffer over-read vulnerability in xmlparse.c. XML_ParseBuffer advances the parse buffer end with parser-\u003em_bufferEnd += len using a caller-supplied length that is not validated against the allocated buffer size, so repeated XML_ParseBuffer calls move m_bufferEnd past the end of the heap allocation and subsequent parsing reads out of bounds. Reaching this path requires a parse buffer to already be present; otherwise XML_ParseBuffer returns XML_ERROR_NO_BUFFER. A buffer is present after a prior call to XML_GetBuffer, either directly (the common case) or indirectly through a prior XML_Parse call that allocates the buffer internally. The over-read discloses adjacent heap memory to the calling application, recovering heap pointers, libc function pointers, and code pointers sufficient to defeat ASLR and build further exploitation primitives.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L",
+              "V3Score": 8.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:92323",
+            "https://access.redhat.com/errata/RHSA-2026:98478",
+            "https://access.redhat.com/security/cve/CVE-2026-77214",
+            "https://bugzilla.redhat.com/2543288",
+            "https://bugzilla.redhat.com/2547476",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2517901",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2538967",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2543288",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2547476",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102633",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66046",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-77214",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93990",
+            "https://errata.almalinux.org/8/ALSA-2026-92323.html",
+            "https://errata.rockylinux.org/RLSA-2026:98478",
+            "https://github.com/libexpat/libexpat/commit/13c5f63a7f1c52c2feee3b16a1134d4fb68e9ea0",
+            "https://github.com/libexpat/libexpat/pull/1393",
+            "https://linux.oracle.com/cve/CVE-2026-77214.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98582.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-77214",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-77214",
+            "https://www.vulncheck.com/advisories/libexpat-heap-buffer-over-read-in-xmlparse-c-via-xml-parsebuffer"
+          ],
+          "PublishedDate": "2026-10-07T15:17:53.327Z",
+          "LastModifiedDate": "2026-11-10T13:19:39.863Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-93990",
+          "PkgID": "expat@2.8.3-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.8.3-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261204%20%28Amazon%20Linux%29",
+            "UID": "96c5aa70f394056b"
+          },
+          "InstalledVersion": "2.8.3-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.1",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:57f8bed354f2936764c797b7478e9f981879024efef7ee5e052329f88cfec4f1",
+            "DiffID": "sha256:fabe6a86e7659e8ac590838843ecf51835146fb059ffe8cf3fa29f66fe619392"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-93990",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:f94e1b98a78c715b7ba37f7d1f4fb8d98a9cea56792c2c8f679c4eb114ac7cc7",
+          "Title": "expat: Expat: XML Injection via Malformed UTF-16 Input",
+          "Description": "Expat before 2.8.5 fails to validate that a high surrogate in UTF-16 input is followed by a low surrogate, allowing malformed UTF-16 sequences to be accepted. Attackers can supply UTF-16 encoded XML containing lone high surrogates that consume the following code unit, causing Expat to pass unpaired surrogates to applications built with XML_UNICODE and to silently replace input characters in other builds.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-176"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:94405",
+            "https://access.redhat.com/errata/RHSA-2026:98478",
+            "https://access.redhat.com/security/cve/CVE-2026-93990",
+            "https://blog.hartwork.org/posts/expat-2-8-5-released/",
+            "https://bugzilla.redhat.com/2543116",
+            "https://bugzilla.redhat.com/2562012",
+            "https://bugzilla.redhat.com/2562013",
+            "https://bugzilla.redhat.com/2562014",
+            "https://bugzilla.redhat.com/2562016",
+            "https://bugzilla.redhat.com/2562017",
+            "https://bugzilla.redhat.com/2562027",
+            "https://bugzilla.redhat.com/2562029",
+            "https://bugzilla.redhat.com/2562032",
+            "https://bugzilla.redhat.com/2562035",
+            "https://bugzilla.redhat.com/2562037",
+            "https://bugzilla.redhat.com/2562038",
+            "https://bugzilla.redhat.com/2562058",
+            "https://bugzilla.redhat.com/2562068",
+            "https://bugzilla.redhat.com/2562071",
+            "https://bugzilla.redhat.com/2562075",
+            "https://bugzilla.redhat.com/2562095",
+            "https://bugzilla.redhat.com/2562096",
+            "https://bugzilla.redhat.com/2562098",
+            "https://bugzilla.redhat.com/2562100",
+            "https://bugzilla.redhat.com/2562103",
+            "https://bugzilla.redhat.com/2562105",
+            "https://bugzilla.redhat.com/2562106",
+            "https://bugzilla.redhat.com/2562114",
+            "https://bugzilla.redhat.com/2562135",
+            "https://bugzilla.redhat.com/2562148",
+            "https://bugzilla.redhat.com/2562157",
+            "https://bugzilla.redhat.com/2562160",
+            "https://bugzilla.redhat.com/2562162",
+            "https://bugzilla.redhat.com/2562164",
+            "https://bugzilla.redhat.com/2562168",
+            "https://bugzilla.redhat.com/2562172",
+            "https://bugzilla.redhat.com/2562183",
+            "https://bugzilla.redhat.com/2562204",
+            "https://bugzilla.redhat.com/2562206",
+            "https://bugzilla.redhat.com/2562209",
+            "https://bugzilla.redhat.com/2562221",
+            "https://bugzilla.redhat.com/2562227",
+            "https://bugzilla.redhat.com/2562234",
+            "https://bugzilla.redhat.com/2562243",
+            "https://bugzilla.redhat.com/2562250",
+            "https://bugzilla.redhat.com/2562255",
+            "https://bugzilla.redhat.com/2562269",
+            "https://bugzilla.redhat.com/2562276",
+            "https://bugzilla.redhat.com/2562280",
+            "https://bugzilla.redhat.com/2562281",
+            "https://bugzilla.redhat.com/2562284",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2517901",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2538967",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2543288",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2547476",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102633",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66046",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-77214",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93990",
+            "https://errata.almalinux.org/8/ALSA-2026-94405.html",
+            "https://errata.rockylinux.org/RLSA-2026:98478",
+            "https://github.com/libexpat/libexpat",
+            "https://github.com/libexpat/libexpat/commit/ff6e1d7e750bbe245178f51a47a965dc8342861a",
+            "https://github.com/libexpat/libexpat/pull/1282",
+            "https://github.com/libexpat/libexpat/releases/tag/R_2_8_5",
+            "https://linux.oracle.com/cve/CVE-2026-93990.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98628.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-93990",
+            "https://ubuntu.com/security/notices/USN-9196-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93990",
+            "https://www.vulncheck.com/advisories/expat-through-2.8.4-malformed-utf-16-acceptance-via-unchecked-surrogate"
+          ],
+          "PublishedDate": "2026-09-19T23:17:10.203Z",
+          "LastModifiedDate": "2026-11-10T13:19:41.84Z"
+        },
+        {
           "VulnerabilityID": "CVE-2026-136270",
           "PkgID": "glibc@2.34-231.amzn2023.0.7.x86_64",
           "PkgName": "glibc",
@@ -16573,7 +17658,7 @@
             "URL": "https://alas.aws.amazon.com/"
           },
           "Fingerprint": "sha256:bdf4b6aedaf13bd92a6811954284cc2f5548f26922c8a05ea0c2bf838b0c4f87",
-          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
           "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -16582,10 +17667,27 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
             "https://ubuntu.com/security/notices/USN-9730-1",
@@ -16617,7 +17719,7 @@
             "URL": "https://alas.aws.amazon.com/"
           },
           "Fingerprint": "sha256:2f3398b725b4fbd50ccaa8f42bc5ef99e58ee6cad55276f56746f66afdd1204f",
-          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
           "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -16626,10 +17728,27 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
             "https://ubuntu.com/security/notices/USN-9730-1",
@@ -16661,7 +17780,7 @@
             "URL": "https://alas.aws.amazon.com/"
           },
           "Fingerprint": "sha256:8234e5a5e80e2776222dd339d4ccf3df726fa8ff2fc08b82673ff5975223b13e",
-          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
           "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -16670,10 +17789,27 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
             "https://ubuntu.com/security/notices/USN-9730-1",
@@ -16705,7 +17841,7 @@
             "URL": "https://alas.aws.amazon.com/"
           },
           "Fingerprint": "sha256:92b5c98e4c9bbff1acaad0ec174bbfd55d005f0d6882b6c5ed59965850b5e795",
-          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
           "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -16714,10 +17850,27 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
             "https://ubuntu.com/security/notices/USN-9730-1",
@@ -16749,7 +17902,7 @@
             "URL": "https://alas.aws.amazon.com/"
           },
           "Fingerprint": "sha256:1ef091369dbcf5ba8e28a942f11ea45311972c5e6c6bbb988e90c662ca08e756",
-          "Title": "The OUTPUT_CHARSET environment variable is not sanitized and is passed ...",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
           "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
           "Severity": "HIGH",
           "CweIDs": [
@@ -16758,10 +17911,27 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
+            "redhat": 3,
+            "rocky": 3,
             "ubuntu": 3
           },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
             "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
             "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
             "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
             "https://ubuntu.com/security/notices/USN-9730-1",
@@ -21150,6 +22320,7 @@
             }
           },
           "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98493",
             "https://access.redhat.com/errata/RHSA-2026:98606",
             "https://access.redhat.com/security/cve/CVE-2026-89407",
             "https://advisory.echohq.com/cve/CVE-2026-89407",
@@ -21158,19 +22329,13 @@
             "https://bugzilla.redhat.com/2538720",
             "https://bugzilla.redhat.com/2539084",
             "https://bugzilla.redhat.com/2539085",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519756",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519775",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2538720",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2539084",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2539085",
             "https://creativecommons.org/licenses/by/4.0/",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89058",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89059",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89407",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89425",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-91777",
             "https://errata.almalinux.org/10/ALSA-2026-98606.html",
-            "https://errata.rockylinux.org/RLSA-2026:98606",
+            "https://errata.rockylinux.org/RLSA-2026:98493",
             "https://getsafety.com/vulnerabilities/SFTY-20260922-89449/CVE-2026-89407",
             "https://github.com/FasterXML/jackson-core",
             "https://github.com/FasterXML/jackson-core/commit/731e794f62623aa0d86ced52490166be903fbb1d",
@@ -21241,27 +22406,20 @@
             }
           },
           "References": [
-            "https://access.redhat.com/errata/RHSA-2026:98606",
+            "https://access.redhat.com/errata/RHSA-2026:90909",
+            "https://access.redhat.com/errata/RHSA-2026:98493",
             "https://access.redhat.com/security/cve/CVE-2026-89425",
             "https://advisory.echohq.com/cve/CVE-2026-89425",
-            "https://bugzilla.redhat.com/2519756",
-            "https://bugzilla.redhat.com/2519775",
-            "https://bugzilla.redhat.com/2538720",
             "https://bugzilla.redhat.com/2539084",
             "https://bugzilla.redhat.com/2539085",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519756",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519775",
+            "https://bugzilla.redhat.com/2554486",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2538720",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2539084",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2539085",
             "https://creativecommons.org/licenses/by/4.0/",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89058",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89059",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89407",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89425",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-91777",
-            "https://errata.almalinux.org/10/ALSA-2026-98606.html",
-            "https://errata.rockylinux.org/RLSA-2026:98606",
+            "https://errata.almalinux.org/8/ALSA-2026-90909.html",
+            "https://errata.rockylinux.org/RLSA-2026:98493",
             "https://github.com/FasterXML/jackson-core",
             "https://github.com/FasterXML/jackson-core/commit/211cf2c5d91abbec38067f37efc1363cd4e88ee3",
             "https://github.com/FasterXML/jackson-core/pull/1698",
@@ -21397,27 +22555,18 @@
             }
           },
           "References": [
-            "https://access.redhat.com/errata/RHSA-2026:98606",
+            "https://access.redhat.com/errata/RHSA-2026:90909",
+            "https://access.redhat.com/errata/RHSA-2026:98492",
             "https://access.redhat.com/security/cve/CVE-2026-91777",
             "https://advisory.echohq.com/cve/CVE-2026-91777",
-            "https://bugzilla.redhat.com/2519756",
-            "https://bugzilla.redhat.com/2519775",
-            "https://bugzilla.redhat.com/2538720",
             "https://bugzilla.redhat.com/2539084",
             "https://bugzilla.redhat.com/2539085",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519756",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2519775",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2538720",
-            "https://bugzilla.redhat.com/show_bug.cgi?id=2539084",
+            "https://bugzilla.redhat.com/2554486",
             "https://bugzilla.redhat.com/show_bug.cgi?id=2539085",
             "https://creativecommons.org/licenses/by/4.0/",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89058",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89059",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89407",
-            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89425",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-91777",
-            "https://errata.almalinux.org/10/ALSA-2026-98606.html",
-            "https://errata.rockylinux.org/RLSA-2026:98606",
+            "https://errata.almalinux.org/8/ALSA-2026-90909.html",
+            "https://errata.rockylinux.org/RLSA-2026:98492",
             "https://github.com/FasterXML/jackson-databind",
             "https://github.com/FasterXML/jackson-databind/commit/37ad9b81712cbb9fb62c2d2c1813593252a24b67",
             "https://github.com/FasterXML/jackson-databind/issues/6204",
@@ -21498,7 +22647,8 @@
             "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
             "github.com/google/guava/releases/tag/v33.7.2",
             "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-            "https://access.redhat.com/errata/RHSA-2026:98602",
+            "https://access.redhat.com/errata/RHSA-2026:110596",
+            "https://access.redhat.com/errata/RHSA-2026:98498",
             "https://access.redhat.com/security/cve/CVE-2026-102554",
             "https://advisory.echohq.com/cve/CVE-2026-102554",
             "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -21506,8 +22656,8 @@
             "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
             "https://creativecommons.org/licenses/by/4.0/",
             "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-            "https://errata.almalinux.org/10/ALSA-2026-98602.html",
-            "https://errata.rockylinux.org/RLSA-2026:98602",
+            "https://errata.almalinux.org/8/ALSA-2026-110596.html",
+            "https://errata.rockylinux.org/RLSA-2026:98498",
             "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
             "https://github.com/google/guava",
             "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
