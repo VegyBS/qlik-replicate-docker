@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a2882a-e38d-75f4-937f-2c6a7472f3ce",
-  "CreatedAt": "2026-12-18T08:00:41.869391461Z",
+  "ReportID": "01a28d3d-ec53-700c-9592-03ef3fdc57d3",
+  "CreatedAt": "2026-12-19T07:39:35.379005135Z",
   "ArtifactID": "sha256:d2729797f9efc053ba28f01e6bfe18ba0e5653f2b5aa80e533d17bb896ba2e50",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
@@ -16548,6 +16548,54 @@
             "/usr/share/licenses/zlib/README"
           ],
           "AnalyzedBy": "rpm"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-141596",
+          "PkgID": "expat@2.11.0-1.amzn2023.0.1.x86_64",
+          "PkgName": "expat",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/expat@2.11.0-1.amzn2023.0.1?arch=x86_64\u0026distro=amazon-2023.12.20261217%20%28Amazon%20Linux%29",
+            "UID": "a31318bc419370eb"
+          },
+          "InstalledVersion": "2.11.0-1.amzn2023.0.1",
+          "FixedVersion": "2.11.0-1.amzn2023.0.2",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:b52244fcf21e830b83a8fd2e45af35f3382a49fc941249c6cabcc915a75e7951",
+            "DiffID": "sha256:e4369d51b6f84adb95b35b7cef8a575c8ef40f05b3010ac52257865a9f46c158"
+          },
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-141596",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com/"
+          },
+          "Fingerprint": "sha256:3b9f31f94d004c7ff202351533127be59af70025d18b3d4c85709519386d5dc2",
+          "Title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ...",
+          "Description": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent() in lib/xmlparse.c that mishandles parser suspension inside CDATA sections within internal general entities. Attackers can supply a crafted XML document to applications whose handlers suspend the parser inside the CDATA section, corrupting parser state and causing a crash.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "VendorSeverity": {
+            "amazon": 2,
+            "azure": 2,
+            "ubuntu": 2
+          },
+          "References": [
+            "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4203-L4208",
+            "https://github.com/libexpat/libexpat/issues/1419",
+            "https://github.com/libexpat/libexpat/pull/1545",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-141596",
+            "https://ubuntu.com/security/notices/USN-9720-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-141596",
+            "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-null-pointer-dereference-via-entity-cdata-suspension"
+          ],
+          "PublishedDate": "2026-12-02T02:17:42.857Z",
+          "LastModifiedDate": "2026-12-02T17:17:33.893Z"
         }
       ]
     },
