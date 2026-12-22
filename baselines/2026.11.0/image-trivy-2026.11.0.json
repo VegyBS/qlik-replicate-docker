@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a28d3d-ec53-700c-9592-03ef3fdc57d3",
-  "CreatedAt": "2026-12-19T07:39:35.379005135Z",
+  "ReportID": "01a29ceb-6b96-77bc-a2a5-be216d449be2",
+  "CreatedAt": "2026-12-22T08:43:23.926509386Z",
   "ArtifactID": "sha256:d2729797f9efc053ba28f01e6bfe18ba0e5653f2b5aa80e533d17bb896ba2e50",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
@@ -16576,12 +16576,12 @@
           "Fingerprint": "sha256:3b9f31f94d004c7ff202351533127be59af70025d18b3d4c85709519386d5dc2",
           "Title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ...",
           "Description": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent() in lib/xmlparse.c that mishandles parser suspension inside CDATA sections within internal general entities. Attackers can supply a crafted XML document to applications whose handlers suspend the parser inside the CDATA section, corrupting parser state and causing a crash.",
-          "Severity": "MEDIUM",
+          "Severity": "HIGH",
           "CweIDs": [
             "CWE-476"
           ],
           "VendorSeverity": {
-            "amazon": 2,
+            "amazon": 3,
             "azure": 2,
             "ubuntu": 2
           },
