@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a28d3c-d9d3-74e9-b9f9-1bfea0e1932e",
-  "CreatedAt": "2026-12-19T07:38:25.107323112Z",
+  "ReportID": "01a29ce9-3175-794a-a86a-e0f224ca3659",
+  "CreatedAt": "2026-12-22T08:40:57.97361103Z",
   "ArtifactID": "sha256:4007e39c727fac6e1cd6a759ffa5a1306068bc5ce8508cbb4e726921550a834e",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
@@ -16576,12 +16576,12 @@
           "Fingerprint": "sha256:af795bc9b7e36081c1e03b8e9be487e4575cfce8ec146e82afda7522c6befb43",
           "Title": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerabil ...",
           "Description": "libexpat through 2.11.0 contains a NULL pointer dereference vulnerability in doContent() in lib/xmlparse.c that mishandles parser suspension inside CDATA sections within internal general entities. Attackers can supply a crafted XML document to applications whose handlers suspend the parser inside the CDATA section, corrupting parser state and causing a crash.",
-          "Severity": "MEDIUM",
+          "Severity": "HIGH",
           "CweIDs": [
             "CWE-476"
           ],
           "VendorSeverity": {
-            "amazon": 2,
+            "amazon": 3,
             "azure": 2,
             "ubuntu": 2
           },
@@ -21286,6 +21286,67 @@
           ],
           "PublishedDate": "2026-10-09T16:17:20.41Z",
           "LastModifiedDate": "2026-10-09T18:17:01.38Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-71290",
+          "VendorIDs": [
+            "GHSA-72q8-9rgw-5g6j"
+          ],
+          "PkgName": "org.apache.httpcomponents.client5:httpclient5",
+          "PkgPath": "opt/attunity/replicate/endpoint_srv/endpoints/SalesforceIL/salesforce-source-endpoint.jar",
+          "PkgIdentifier": {
+            "PURL": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.5.2",
+            "UID": "3e915ad9bfeeb651"
+          },
+          "InstalledVersion": "5.5.2",
+          "FixedVersion": "5.6.4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:9eaf15ef5fe5d369cdf5ddfca1866b4ac565693e14d1b843fc0664307a9dd256",
+            "DiffID": "sha256:4789aa9e72d41e20788d5f772a1075f8a8514eb1924248a68f99a34e8bf24f01"
+          },
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-71290",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Maven",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
+          },
+          "Fingerprint": "sha256:c0ea281d96ea3e34f2598b713bea6a97d6d3fe878113bc58d34bf7ae5946c342",
+          "Title": "org.apache.httpcomponents.client5/httpclient5: Apache HttpComponents Client: Server impersonation via improper TLS hostname verification",
+          "Description": "Improper TLS hostname verification vulnerability in Apache HttpComponents Client 5.4 or newer. HostnameVerificationPolicy#BUILTIN setting has no effect when used with the async version of HttpClient. An attacker that can intercept and modify traffic between the client and the server can impersonate the server by presenting a valid certificate for a different domain. \n\n\nPlease note the classic version of HttpClient is not affected by this vulnerability. \n\nAffected users are recommended to upgrade to at least version 5.6.4, which fixes the issue.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "VendorSeverity": {
+            "ghsa": 4,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/08/13/6",
+            "https://access.redhat.com/security/cve/CVE-2026-71290",
+            "https://advisory.echohq.com/cve/CVE-2026-71290",
+            "https://github.com/advisories/GHSA-72q8-9rgw-5g6j",
+            "https://github.com/apache/httpcomponents-client",
+            "https://github.com/apache/httpcomponents-client/commit/2422b6c89aaacb8d25823b7535479a6fb5a09d0d",
+            "https://github.com/apache/httpcomponents-client/releases/tag/rel/v5.6.4",
+            "https://lists.apache.org/thread/bhf7g2zwpom2ohvwjjjlonc93br2s8vq",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-71290",
+            "https://www.cve.org/CVERecord?id=CVE-2026-71290"
+          ],
+          "PublishedDate": "2026-08-11T21:17:51.157Z",
+          "LastModifiedDate": "2026-10-24T15:10:00.19Z"
         },
         {
           "VulnerabilityID": "CVE-2026-64607",

@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a28d3a-ec59-7ca8-9370-6e18800998ff",
-  "CreatedAt": "2026-12-19T07:36:18.777831566Z",
+  "ReportID": "01a29ce6-6a05-7e79-8a1e-16b873a10e68",
+  "CreatedAt": "2026-12-22T08:37:55.845951089Z",
   "ArtifactName": "out/data-2026.5.2",
   "ArtifactType": "filesystem",
   "Results": [
@@ -303,11 +303,11 @@
               },
               {
                 "Number": 29,
-                "Content": "************************",
+                "Content": "********************************************",
                 "IsCause": true,
                 "Annotation": "",
                 "Truncated": false,
-                "Highlighted": "************************",
+                "Highlighted": "********************************************",
                 "FirstCause": false,
                 "LastCause": true
               },
