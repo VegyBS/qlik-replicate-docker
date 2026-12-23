@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a29ce9-3175-794a-a86a-e0f224ca3659",
-  "CreatedAt": "2026-12-22T08:40:57.97361103Z",
+  "ReportID": "01a2a207-7759-7bd1-9d90-58f053e39757",
+  "CreatedAt": "2026-12-23T08:32:08.025776433Z",
   "ArtifactID": "sha256:4007e39c727fac6e1cd6a759ffa5a1306068bc5ce8508cbb4e726921550a834e",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
