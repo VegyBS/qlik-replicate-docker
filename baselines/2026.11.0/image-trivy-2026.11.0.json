@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.70.0"
   },
-  "ReportID": "01a2a207-fa47-72f1-b82d-d10652933d4d",
-  "CreatedAt": "2026-12-23T08:32:41.543194599Z",
+  "ReportID": "01a2a72f-b4e4-7625-9282-1f7a30382518",
+  "CreatedAt": "2026-12-24T08:34:11.300405554Z",
   "ArtifactID": "sha256:d2729797f9efc053ba28f01e6bfe18ba0e5653f2b5aa80e533d17bb896ba2e50",
   "ArtifactName": "qlik-replicate:latest",
   "ArtifactType": "container_image",
@@ -24613,6 +24613,71 @@
           "LastModifiedDate": "2026-10-08T16:18:00.33Z"
         },
         {
+          "VulnerabilityID": "CVE-2026-93452",
+          "VendorIDs": [
+            "GHSA-pm27-vjq7-f5fv"
+          ],
+          "PkgName": "org.xerial.snappy:snappy-java",
+          "PkgPath": "opt/attunity/replicate/endpoint_srv/externals/snappy-java-1.1.10.8.jar",
+          "PkgIdentifier": {
+            "PURL": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.8",
+            "UID": "4818b7f183809bd1"
+          },
+          "InstalledVersion": "1.1.10.8",
+          "FixedVersion": "1.1.10.9",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:4431abddea07ffd0c76606c08f41eb83446b1b1b1efa2ab0e46fd1f566a6682e",
+            "DiffID": "sha256:af715c3813695b6468fc12cc60439917eebff4212dc096a08807a3ee139be06e"
+          },
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-93452",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Maven",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
+          },
+          "Fingerprint": "sha256:08da2011850a5f7b18972388269a8323adf965a7dae725c16cc0da9adb2f3c37",
+          "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service due to buffer overflow in Snappy.compress",
+          "Description": "snappy-java through 1.1.10.8 contains a buffer overflow vulnerability in Snappy.compress(ByteBuffer, ByteBuffer) that writes past the end of the destination buffer. Attackers can supply incompressible data that exceeds the destination buffer's remaining capacity, corrupting off-heap memory and causing JVM termination.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-93452",
+            "https://advisory.echohq.com/cve/CVE-2026-93452",
+            "https://github.com/advisories/GHSA-pm27-vjq7-f5fv",
+            "https://github.com/xerial/snappy-java",
+            "https://github.com/xerial/snappy-java/blob/v1.1.10.8/src/main/java/org/xerial/snappy/Snappy.java#L137",
+            "https://github.com/xerial/snappy-java/commit/943c6043a292568575e8347af4507d015e802c75",
+            "https://github.com/xerial/snappy-java/issues/732",
+            "https://github.com/xerial/snappy-java/pull/739",
+            "https://github.com/xerial/snappy-java/releases/tag/v1.1.10.9",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-93452",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93452",
+            "https://www.vulncheck.com/advisories/snappy-java-through-1.1.10.8-buffer-overflow-in-snappy-compress"
+          ],
+          "PublishedDate": "2026-09-18T00:17:49.54Z",
+          "LastModifiedDate": "2026-10-08T16:18:00.507Z"
+        },
+        {
           "VulnerabilityID": "CVE-2026-116590",
           "VendorIDs": [
             "GHSA-xqrx-qh46-34m7"
@@ -24661,6 +24726,7 @@
           },
           "References": [
             "https://access.redhat.com/security/cve/CVE-2026-116590",
+            "https://advisory.echohq.com/cve/CVE-2026-116590",
             "https://github.com/xerial/snappy-java",
             "https://github.com/xerial/snappy-java/commit/2d7ca71c087a98f1219fb2d51909f3891c3ce77b",
             "https://github.com/xerial/snappy-java/pull/741",
